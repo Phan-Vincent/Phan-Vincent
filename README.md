@@ -1,6 +1,6 @@
 ### Hi, I'm Vincent 👋
 
-I work on healthcare security. I spent four years as a **Certified Pharmacy Technician** handling
+I work on healthcare security. I have six years of experience as a **Certified Pharmacy Technician** handling
 HIPAA-regulated patient data, and I'm now studying for a **BS in Information Systems
 (Cybersecurity)** at CSU San Bernardino. I build systems that are secure by default,
 test what they claim, and document what could go wrong.
